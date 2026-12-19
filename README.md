@@ -2,6 +2,8 @@
 
 Exploratory data analysis of weekly sales across 45 Walmart stores (February 2010 to October 2012). The project asks what actually drives weekly sales: the economy (CPI, unemployment, fuel price), temperature, holidays, seasonality, or the store itself. Built with Python (pandas, seaborn, matplotlib).
 
+Link to dashboard : https://walmart-sales-analysis-gzd2tt7gnfqzg9t7zvndmx.streamlit.app/
+
 ## Dataset
 
 - **Source:** Walmart Store Sales dataset on Kaggle. *(Add the link to the dataset page here.)*
